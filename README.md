@@ -1,4 +1,4 @@
-# Lego Mindstorms Color Sorter meets Industrie 4.0 – IoT Data Streaming & Condition Monitoring
+# IoT Data Streaming & Condition Monitoring
 
 ## Projektbeschreibung
 
@@ -47,7 +47,11 @@ Die Sensoren veröffentlichen Messwerte als MQTT-Nachrichten. Diese werden von d
 - geringe Datenlast
 - geeignet für IoT-Systeme
 
-siehe Bild 1 für eine tiefe Betrachtung
+**siehe Bild MQTT-Ansicht im Ordner Illustrationen für eine tiefere Betrachtung**
+
+- MQTT Topic-Struktur
+- Beispiel einer übertragenen JSON-Nachricht
+- MQTT Client mit empfangenen Sensordaten
 
 ---
 
