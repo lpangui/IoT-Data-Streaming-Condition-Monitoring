@@ -124,4 +124,8 @@ werden.
 
 ---
 
-# Projektstruktur
+## Lernergebnisse
+
+Durch das Projekt konnten praktische Kenntnisse in den Bereichen **Internet of Things, Datenkommunikation, Echtzeit-Datenverarbeitung, Datenmodellierung und industrielle Datenanalyse** aufgebaut werden.
+
+Das Projekt zeigt den vollständigen Aufbau einer IoT-Datenpipeline und verbindet Sensordatenerfassung, Datenverarbeitung und Persistierung innerhalb eines Industrie-4.0-Szenarios.
