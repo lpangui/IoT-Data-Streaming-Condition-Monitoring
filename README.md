@@ -41,17 +41,11 @@ Für die Echtzeitkommunikation wurde das MQTT-Protokoll nach dem Publish/Subscri
 
 Die Sensoren veröffentlichen Messwerte als MQTT-Nachrichten. Diese werden von definierten Subscriber-Komponenten empfangen und weiterverarbeitet.
 
-**Vorteile:**
-
-- Echtzeitübertragung
-- geringe Datenlast
-- geeignet für IoT-Systeme
-
-**siehe Bild MQTT-Ansicht im Ordner Illustrationen für eine tiefere Betrachtung**
-
 - MQTT Topic-Struktur
 - Beispiel einer übertragenen JSON-Nachricht
 - MQTT Client mit empfangenen Sensordaten
+
+**siehe Bild MQTT-Ansicht im Ordner Illustrationen für eine tiefere Betrachtung**
 
 ---
 
@@ -67,7 +61,7 @@ Die Daten wurden:
 
 Durch die grafische Programmierung konnten Datenflüsse übersichtlich modelliert werden.
 
-📷 **Screenshot hinzufügen:**
+**siehe Bilder "node-red-flow" im Ordner Illustrationen für eine tiefere Betrachtung**
 - Node-RED Flow mit MQTT Input, Verarbeitung und Datenbank-Output
 
 ---
@@ -78,14 +72,11 @@ Die eingehenden Sensordaten wurden in ein einheitliches Datenformat überführt.
 
 Beispielsweise wurden:
 
-- unterschiedliche Datenstrukturen vereinheitlicht
-- Zeitstempel ergänzt
+- Zeitstempel mittels des Windowing-Ansatzes ergänzt
 - relevante Messwerte extrahiert
 
 Dadurch konnten die Sensordaten effizient gespeichert und später analysiert werden.
-
-📷 **Screenshot hinzufügen:**
-- Beispiel einer JSON-Struktur vor und nach der Harmonisierung
+**siehe Bild "Windowing" im Ordner Illustrationen für eine tiefere Betrachtung**
 
 ---
 
@@ -99,10 +90,9 @@ Die Datenbank ermöglicht:
 - strukturierte Analyse
 - Grundlage für Condition Monitoring
 
-📷 **Screenshot hinzufügen:**
-- Datenbanktabellen
-- gespeicherte Sensordaten
-- SQL-Abfrage mit Ergebnissen
+**siehe Bilder "Datenspeicherung Umgebung und Maschine" im Ordner Illustrationen für eine tiefere Betrachtung**
+
+**siehe Programmcode der gesamten Umsetzung der Datenpersistierung- und harmonisierung im Ordner Code**
 
 ---
 
@@ -117,9 +107,6 @@ Durch die Analyse historischer und aktueller Sensordaten können beispielsweise:
 - mögliche Fehler identifiziert
 
 werden.
-
-📷 **Screenshot hinzufügen:**
-- Dashboard oder Visualisierung der Sensordaten (falls vorhanden)
 
 ---
 
