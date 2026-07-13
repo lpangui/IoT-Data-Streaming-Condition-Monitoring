@@ -33,9 +33,7 @@ Die entwickelte IoT-Pipeline besteht aus mehreren Komponenten:
 
 ## MQTT Data Streaming
 
-Für die Echtzeitkommunikation wurde das MQTT-Protokoll nach dem Publish/Subscribe-Prinzip verwendet.
-
-Die Sensoren veröffentlichen Messwerte als MQTT-Nachrichten. Diese werden von definierten Subscriber-Komponenten empfangen und weiterverarbeitet.
+Für die Echtzeitkommunikation wurde das MQTT-Protokoll nach dem Publish/Subscribe-Prinzip verwendet. Die Sensoren veröffentlichen Messwerte als MQTT-Nachrichten. Diese werden von definierten Subscriber-Komponenten empfangen und weiterverarbeitet.
 
 - MQTT Topic-Struktur
 - Beispiel einer übertragenen JSON-Nachricht
@@ -122,6 +120,4 @@ werden.
 
 ## Lernergebnisse
 
-Durch das Projekt konnten praktische Kenntnisse in den Bereichen **Internet of Things, Datenkommunikation, Echtzeit-Datenverarbeitung, Datenmodellierung und industrielle Datenanalyse** aufgebaut werden.
-
-Das Projekt zeigt den vollständigen Aufbau einer IoT-Datenpipeline und verbindet Sensordatenerfassung, Datenverarbeitung und Persistierung innerhalb eines Industrie-4.0-Szenarios.
+Durch das Projekt konnten praktische Kenntnisse in den Bereichen **Internet of Things, Datenkommunikation, Echtzeit-Datenverarbeitung, Datenmodellierung und industrielle Datenanalyse** aufgebaut werden. Das Projekt zeigt den vollständigen Aufbau einer IoT-Datenpipeline und verbindet Sensordatenerfassung, Datenverarbeitung und Persistierung innerhalb eines Industrie-4.0-Szenarios.
