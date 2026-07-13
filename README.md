@@ -2,13 +2,9 @@
 
 ## Projektbeschreibung
 
-Im Rahmen des Moduls **MW220 Internet of Things (IoT)** an der Hochschule Ludwigshafen wurde das Projekt **„Lego Mindstorms Color Sorter meets Industrie 4.0“** entwickelt.
+Ich habe im Rahmen des Moduls Internet of Things (IoT) am Projekt **„Lego Mindstorms Color Sorter meets Industrie 4.0“** gearbeitet. Ziel des Projekts war die Integration eines Lego Mindstorms Systems in eine industrielle IoT-Umgebung. Dabei wurde eine Datenpipeline zur Erfassung, Übertragung, Verarbeitung und Speicherung von Sensordaten umgesetzt.
 
-Ziel des Projekts war die Integration eines Lego Mindstorms Systems in eine industrielle IoT-Umgebung. Dabei wurde eine Datenpipeline zur Erfassung, Übertragung, Verarbeitung und Speicherung von Sensordaten umgesetzt.
-
-Der Schwerpunkt dieses Teilprojekts lag auf dem Aufbau eines **Data-Streaming-Systems mit Datenharmonisierung und Persistierung**. Die Sensordaten des Lego Mindstorms Systems wurden in Echtzeit übertragen, verarbeitet und in einer relationalen Datenbank gespeichert.
-
-Die gespeicherten Daten bilden die Grundlage für weitere Anwendungen wie ein **Condition Monitoring zur Zustandsüberwachung des Systems**.
+Der Schwerpunkt dieses Teilprojekts lag auf dem Aufbau eines **Data-Streaming-Systems mit Datenharmonisierung und Persistierung**. Die Sensordaten des Lego Mindstorms Systems wurden in Echtzeit übertragen, verarbeitet und in einer relationalen Datenbank gespeichert. Die gespeicherten Daten bilden die Grundlage für weitere Anwendungen wie ein **Condition Monitoring zur Zustandsüberwachung des Systems**.
 
 ---
 
